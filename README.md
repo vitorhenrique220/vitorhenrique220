@@ -1,5 +1,3 @@
-Hi Vitor 
-
 *Vitor Henrique*
 
 **`Desenvolvedor`**
